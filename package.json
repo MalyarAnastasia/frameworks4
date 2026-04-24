@@ -1,0 +1,20 @@
+{
+  "name": "frameworks4-booking-fsm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Educational web service: idempotent multi-step process with compensation, logs, metrics, and health checks.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pino": "^9.7.0",
+    "pino-http": "^10.5.0",
+    "prom-client": "^15.1.3",
+    "uuid": "^11.1.0"
+  }
+}
+
